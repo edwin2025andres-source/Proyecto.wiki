@@ -8,7 +8,6 @@ Contenido
 [[3 Requerimientos No Funcionales]]
 [[4 Diseño]]
 [[5 Interacción con Stakeholders]]
-[[6 Sustentación]]
 Resumen del proyecto
 
 FinControl permite a cualquier persona registrar sus ingresos y gastos, clasificarlos por categorías, definir presupuestos mensuales, recibir alertas cuando se acerca a su límite de gasto, visualizar reportes gráficos, exportar su información y establecer metas de ahorro.
