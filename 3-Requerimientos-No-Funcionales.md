@@ -1,4 +1,4 @@
-| #   | Requerimiento | Atributo de calidad | Prioridad |
+|     | Requerimiento | Atributo de calidad | Prioridad |
 | --- | --- | --- | --- |
 | RNF01 | El sistema debe responder a las acciones del usuario (registrar movimiento, cargar reporte) en menos de 2 segundos. | Rendimiento | Alta |
 | RNF02 | Las contraseñas deben almacenarse cifradas (hash) y la comunicación entre cliente y servidor debe ser mediante HTTPS. | Seguridad | Alta |
