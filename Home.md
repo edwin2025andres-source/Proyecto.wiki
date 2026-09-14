@@ -1,4 +1,4 @@
-FinControl – App de control de gastos personales
+ App de control de gastos personales FinControl
 
 Bienvenido a la wiki del proyecto FinControl, una aplicación web para el control de gastos e ingresos personales.
 
