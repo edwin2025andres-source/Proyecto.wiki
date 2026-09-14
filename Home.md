@@ -1,28 +1,16 @@
-1. Contexto del Trabajo
-Problemática
+FinControl – App de control de gastos personales
 
-Muchas personas no llevan un control claro de sus ingresos y gastos, lo que dificulta identificar en qué se les va el dinero, cumplir metas de ahorro o detectar gastos innecesarios. Herramientas como cuadernos, notas o Excel son poco prácticas, no generan alertas ni visualizaciones claras, y no acompañan al usuario en tiempo real desde cualquier dispositivo.
+Bienvenido a la wiki del proyecto FinControl, una aplicación web para el control de gastos e ingresos personales.
 
-Relevancia
+Contenido
+[[1 Contexto del Trabajo]]
+[[2 Historias de Usuario]]
+[[3 Requerimientos No Funcionales]]
+[[4 Diseño]]
+[[5 Interacción con Stakeholders]]
+[[6 Sustentación]]
+Resumen del proyecto
 
-La falta de educación financiera y de herramientas accesibles contribuye a problemas de sobreendeudamiento y ahorro insuficiente. Una aplicación simple y visual de control de gastos ayuda a que cualquier persona, sin conocimientos financieros avanzados, tome mejores decisiones sobre su dinero.
+FinControl permite a cualquier persona registrar sus ingresos y gastos, clasificarlos por categorías, definir presupuestos mensuales, recibir alertas cuando se acerca a su límite de gasto, visualizar reportes gráficos, exportar su información y establecer metas de ahorro.
 
-¿Qué se realizará?
-
-Se desarrollará FinControl, una aplicación web que permite a los usuarios:
-
-Registrar ingresos y gastos
-Clasificarlos por categorías personalizables
-Visualizar reportes (gráficos, resúmenes mensuales)
-Definir presupuestos y metas de ahorro
-¿A quién va dirigido?
-
-A personas naturales que desean llevar un control personal de sus finanzas, sin necesidad de conocimientos contables (estudiantes, trabajadores independientes, familias).
-
-Funcionalidades relevantes
-Registro de ingresos y gastos con categorías personalizables
-Definición de presupuestos mensuales por categoría
-Reportes visuales (gráficos de torta/barras) de gastos por período
-Notificaciones/alertas cuando se supera un presupuesto
-Historial y búsqueda/filtrado de movimientos
-Autenticación de usuario (registro/login)
+Rol de usuario: Usuario individual Plataforma: Aplicación web (diseño responsive) Equipo: [nombres de los integrantes] Fecha del Avance 1: [fecha de entrega]
