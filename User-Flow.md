@@ -1,0 +1,1 @@
+![alt](<img width="775" height="592" alt="Captura de pantalla 2026-09-13 214014" src="https://github.com/user-attachments/assets/f8879485-d80f-4d9a-a3af-3284459f42a3" />)
